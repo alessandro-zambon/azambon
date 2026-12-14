@@ -25,4 +25,9 @@ I am currently working with a research group at **TU Delft** on medical vision f
   - `2025 – 2026` — Erasmus+ Exchange, **Lodz University of Technology**
   - `2023 – 2026` — B.Sc. in Biomedical Engineering, **University of Padua**
 - **Tools:** `Python` (`PyTorch`, `NumPy`, `Pandas`, `Matplotlib`, `XGBoost`, `Synthcity`), `MATLAB`, `C/C++` (Arduino), `MicroPython` (`ESP32`), `3D Slicer`
-- **Languages & Certifications:** Italian (native), English (**IELTS Academic 8.0 — CEFR C1**); *Machine Learning with Python* & *Scientific Computing with Python*; *Ready Teddy Go* Robotics Course
+- **Languages:** Italian (native), English (**IELTS Academic 8.0 — CEFR C1**)
+- **Certifications:**
+  - *MDRP1x: Medical Devices Regulation in Practice* — DelftX / TU Delft (edX)
+  - *Machine Learning with Python* & *Scientific Computing with Python* — freeCodeCamp
+  - *AI Fluency for Students* & *Claude 101* — Anthropic
+  - *Ready Teddy, Go!* (30h course on communication & social interaction of SEN students) — Erasmus+ / Lodz University of Technology
